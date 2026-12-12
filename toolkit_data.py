@@ -474,7 +474,6 @@ TOOLKIT = [('About this toolkit',
     '- Full source list with links and access dates to be added during practitioner review.\n'
     '\n'
     'You are not alone. Explore. Learn. Create. Reflect. Share.')])]
-
 POSTERS = [
     ("It is never your fault.", "If someone shared a fake image of you, the person who made and shared it is responsible. You deserve care, not blame.", ("Need help? Call 109", "Free, 24 hours")),
     ("Pause. Notice. Choose.", "Stop scrolling. Name what happened and how you feel. Pick one next step. You do not have to do it all today.", ("In danger? Call 999", "Or Kaan Pete Roi +880 9612-119911")),
